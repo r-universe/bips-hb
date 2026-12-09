@@ -8,9 +8,6 @@
 [submodule "HMMpa"]
 	path = HMMpa
 	url = https://github.com/bips-hb/HMMpa
-[submodule "IDEFICS.scalc"]
-	path = IDEFICS.scalc
-	url = https://github.com/bips-hb/IDEFICS_scalc
 [submodule "SRSim"]
 	path = SRSim
 	url = https://github.com/bips-hb/srsim
@@ -26,6 +23,12 @@
 [submodule "cpi"]
 	path = cpi
 	url = https://github.com/bips-hb/cpi
+[submodule "dsApply"]
+	path = dsApply
+	url = https://github.com/bips-hb/dsApply
+[submodule "dsApplyClient"]
+	path = dsApplyClient
+	url = https://github.com/bips-hb/dsApplyClient
 [submodule "dsDashboard"]
 	path = dsDashboard
 	url = https://github.com/bips-hb/dsDashboard
@@ -44,6 +47,9 @@
 [submodule "neuralnet"]
 	path = neuralnet
 	url = https://github.com/bips-hb/neuralnet
+[submodule "pediatric.zcalc"]
+	path = pediatric.zcalc
+	url = https://github.com/bips-hb/pediatric.zcalc
 [submodule "pvm"]
 	path = pvm
 	url = https://github.com/bips-hb/pvm
